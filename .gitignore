@@ -1,0 +1,45 @@
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+.venv/
+venv/
+env/
+
+# Build / packaging
+build/
+dist/
+*.egg-info/
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+*.swo
+Thumbs.db
+.DS_Store
+
+# Project runtime artifacts
+.exam_rag/
+*.npy
+*.jsonl
+
+# Generated outputs
+answers.csv
+answers.json
+submission.json
+review.csv
+
+# Logs
+*.log
